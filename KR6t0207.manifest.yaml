@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6t0207/v1
+canonical_location: https://kanripo.org/bkk/KR6t0207/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0207_001.yaml, hash: 'sha256:21920ce64b62209240c6b134a123656148ca02073e1b0fd1ed58e2a83ee9578e'}
+  - {seq: 2, filename: KR6t0207_002.yaml, hash: 'sha256:57e0b7fc3da20de4c203be1cd4c92a61dfad427c3d0e750d21b7a6f1144ee436'}
+  - {seq: 3, filename: KR6t0207_003.yaml, hash: 'sha256:29e7db93b518da0a6c79f64f83c6cd363453895c1ac6f44112f652441496b2af'}
+  - {seq: 4, filename: KR6t0207_004.yaml, hash: 'sha256:796275736a6a85df6021d35ef2093acaee1008025c2ddd44c1232ec9020ac374'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0207_001.markers.yaml, hash: 'sha256:7827bf5fedca7161f954e8de4a24c86f539252dcf999470c3bf047c7190c5a12'}
+  - {seq: 2, role: markers, filename: assets/KR6t0207_002.markers.yaml, hash: 'sha256:b3a9100b29740116304b872a9864ffa5a5ebe40621231e051eb96bd070a9c5a8'}
+  - {seq: 3, role: markers, filename: assets/KR6t0207_003.markers.yaml, hash: 'sha256:8e2a2305a0347e77373ad9ae075a3c8e596ea638c0632ee37918fdf2e9b37b1e'}
+  - {seq: 4, role: markers, filename: assets/KR6t0207_004.markers.yaml, hash: 'sha256:15c228690b0deb92a8fab31cb07bc3ccc656828f9e1bf36f6230eca993b056fa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 25094
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9070
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4454
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8208
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6t0207_T_004-0870a18.h.4
+    span:
+    - body
+    - 0
+    - 8208
+  label: 師口卷第四
+  type: section
+  level: 2
+metadata:
+  title: 師口
+  identifiers:
+    krp: KR6t0207
+    canon: T
+    vol: '78'
+    'no': '2501'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0207.xml
+  edition:
+    short: bkk
+hash: sha256:5b5fb532e8aeacad0fafc443f015457b2b9d6cae227c38cf1b2b4ac56b6d88a2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
