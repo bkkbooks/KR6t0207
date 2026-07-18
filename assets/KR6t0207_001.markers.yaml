@@ -4008,6 +4008,7 @@ markers:
   - {type: indent, offset: 11136, content: 　, id: ''}
   - {type: line-break, offset: 11139, content: '', id: T_0841a15}
   - {type: punctuation, offset: 11148, content: (, id: ''}
+  - {type: voice, offset: 11148, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 11152, content: ), id: ''}
   - {type: line-break, offset: 11159, content: '', id: T_0841a16}
   - {type: indent, offset: 11159, content: 　, id: ''}
@@ -8852,4 +8853,4 @@ markers:
   - {type: indent, offset: 25088, content: 　, id: ''}
   - {type: substitution, offset: 25093, original: 歳, replacement: 歲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19452}}
   back: []
-hash: sha256:7827bf5fedca7161f954e8de4a24c86f539252dcf999470c3bf047c7190c5a12
+hash: sha256:9df7073c24c787921fef6f63ff0b107e601a1ae2b787d4bcacaf824dcefe20fd
